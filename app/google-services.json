@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "416758958049",
+    "firebase_url": "https://projectiotbr-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "projectiotbr",
+    "storage_bucket": "projectiotbr.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:416758958049:android:44967b2850e94c39eaf4a0",
+        "android_client_info": {
+          "package_name": "com.projek.bdhtapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBzpi6q3G7tLYAsCvx7v8mJAXMd6G4vj5k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

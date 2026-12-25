@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+
+    <!-- Brand & surface (light) -->
+    <color name="primary">#0F766E</color>
+    <color name="on_primary">#FFFFFFFF</color>
+    <color name="primary_container">#C6EFE8</color>
+    <color name="on_primary_container">#00201C</color>
+    <color name="secondary">#4A635F</color>
+    <color name="on_secondary">#FFFFFFFF</color>
+
+    <color name="background">#F4F8F7</color>
+    <color name="surface">#FFFFFFFF</color>
+    <color name="surface_variant">#E3EDEA</color>
+    <color name="on_surface">#111C1A</color>
+    <color name="on_background">#111C1A</color>
+    <color name="on_surface_variant">#5B6B68</color>
+    <color name="outline">#C6D5D1</color>
+
+    <!-- Semantic -->
+    <color name="success">#177245</color>
+    <color name="success_container">#C9F2DA</color>
+    <color name="warning">#A35B00</color>
+    <color name="on_warning_container">#3D2600</color>
+    <color name="warning_container">#FFE7BF</color>
+    <color name="danger">#BA1A1A</color>
+    <color name="on_danger_container">#410002</color>
+    <color name="danger_container">#FFDAD6</color>
+    <color name="neutral_container">#E3EDEA</color>
+
+    <!-- Gauge -->
+    <color name="gauge_normal">#0E8A72</color>
+    <color name="gauge_warm">#D97706</color>
+    <color name="gauge_high">#DC2626</color>
+    <color name="gauge_track">#E2EDEA</color>
+    <color name="gauge_tick">#93A5A1</color>
+
+    <!-- Lamp indicator -->
+    <color name="lamp_on">#B45309</color>
+    <color name="lamp_on_container">#FFE9C7</color>
+    <color name="lamp_off">#64746F</color>
+    <color name="lamp_off_container">#E8F0EE</color>
+</resources>

@@ -1,0 +1,70 @@
+<resources>
+    <string name="app_name">DHT11 Monitoring</string>
+    <string name="app_subtitle">Monitoring Suhu &amp; Kelembapan</string>
+
+    <string name="status_online">Online</string>
+    <string name="status_offline">Offline</string>
+    <string name="status_unknown">Unknown</string>
+
+    <string name="air_temperature">Suhu Udara</string>
+    <string name="air_humidity">Kelembapan Udara</string>
+    <string name="humidity_hint">Relative humidity</string>
+    <string name="gauge_scale">0 – 50 °C</string>
+    <string name="value_empty">--</string>
+    <string name="humidity_empty">-- %</string>
+
+    <string name="condition_normal">Normal</string>
+    <string name="condition_warm">Hangat</string>
+    <string name="condition_high">Tinggi</string>
+    <string name="condition_unknown">Belum ada data</string>
+    <string name="condition_source">Kondisi perangkat: %1$s</string>
+    <string name="condition_last_data">%1$s · data terakhir</string>
+
+    <string name="lamp_1">Lampu 1</string>
+    <string name="lamp_2">Lampu 2</string>
+    <string name="gpio4">GPIO4</string>
+    <string name="gpio5">GPIO5</string>
+    <string name="lamp_on">ON</string>
+    <string name="lamp_off">OFF</string>
+    <string name="lamp_unknown">—</string>
+    <string name="lamp_status_on">Lampu menyala</string>
+    <string name="lamp_status_off">Lampu mati</string>
+    <string name="lamp_status_unknown">Status belum tersedia</string>
+
+    <string name="sensor_control_title">Kontrol Sensor</string>
+    <string name="sensor_control_description">Sensor dikendalikan dari aplikasi. Saat dinonaktifkan, ESP8266 berhenti membaca DHT11 dan mematikan kedua lampu indikator.</string>
+    <string name="sensor_state_on">Sensor Aktif</string>
+    <string name="sensor_state_off">Sensor Nonaktif</string>
+    <string name="sensor_state_waiting">Menunggu data pengaturan dari Firebase</string>
+    <string name="sensor_state_on_desc">Pembacaan suhu dan kelembapan berjalan.</string>
+    <string name="sensor_state_off_desc">Pembacaan sensor dihentikan. Data terakhir tetap ditampilkan.</string>
+    <string name="sensor_disable_dialog_title">Nonaktifkan sensor?</string>
+    <string name="sensor_disable_dialog_message">ESP8266 akan berhenti membaca DHT11 dan mematikan kedua lampu indikator. Nilai suhu dan kelembapan terakhir tetap tersimpan.</string>
+    <string name="sensor_disable_confirm">Nonaktifkan</string>
+    <string name="sensor_disable_cancel">Batal</string>
+    <string name="sensor_write_success">Pengaturan sensor diperbarui.</string>
+    <string name="sensor_write_in_progress">Mengirim pengaturan ke Firebase…</string>
+
+    <string name="last_update_title">Pembaruan Terakhir</string>
+    <string name="last_update_empty">Belum ada data</string>
+    <string name="last_update_waiting">Menunggu data dari perangkat</string>
+    <string name="last_update_fresh">Data terbaru</string>
+    <string name="last_update_relative">Data terbaru • %1$s</string>
+    <string name="last_update_stale_offline">Perangkat offline • %1$s</string>
+    <string name="last_update_stale_inactive">Data terakhir • monitoring nonaktif</string>
+    <string name="last_update_stale_error">Pembaruan terhenti karena sensor error</string>
+    <string name="last_update_firebase_offline">Menunggu koneksi Firebase</string>
+
+    <string name="sensor_error_title">Sensor DHT11 bermasalah</string>
+    <string name="sensor_error_message">Sensor gagal membaca suhu dan kelembapan. Nilai terakhir tidak ditampilkan agar tidak dianggap data baru. Periksa kabel dan catu daya sensor pada ESP8266.</string>
+
+    <string name="sensor_inactive_message">Monitoring sedang dinonaktifkan. Suhu dan kelembapan di bawah adalah data terakhir sebelum sensor dimatikan.</string>
+
+    <string name="firebase_banner_title">Firebase belum terhubung</string>
+    <string name="firebase_banner_message">Aplikasi menunggu koneksi ke Realtime Database. Data mungkin belum terbaru.</string>
+
+    <string name="config_error_title">Firebase belum dikonfigurasi</string>
+    <string name="config_error_message">Isi FIREBASE_API_KEY, FIREBASE_APP_ID, dan FIREBASE_PROJECT_ID di local.properties, lalu build ulang aplikasi. Lihat FIREBASE_SETUP.md.</string>
+
+    <string name="footer_source">Sumber data: Firebase Realtime Database · dht11/device_001</string>
+</resources>

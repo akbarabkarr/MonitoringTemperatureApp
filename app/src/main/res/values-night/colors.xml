@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#0B1413</color>
+    <color name="surface">#131F1D</color>
+    <color name="surface_variant">#1E2B29</color>
+    <color name="on_surface">#E3F0ED</color>
+    <color name="on_background">#E3F0ED</color>
+    <color name="on_surface_variant">#A6B8B4</color>
+    <color name="outline">#33423F</color>
+
+    <color name="primary">#5CD6C4</color>
+    <color name="on_primary">#003731</color>
+    <color name="primary_container">#0C5148</color>
+    <color name="on_primary_container">#B7F2E8</color>
+    <color name="secondary">#B0CCC6</color>
+    <color name="on_secondary">#1B3531</color>
+
+    <color name="success">#6FDCA0</color>
+    <color name="success_container">#10341F</color>
+    <color name="warning">#FFC46B</color>
+    <color name="on_warning_container">#FFE7BF</color>
+    <color name="warning_container">#3A2A08</color>
+    <color name="danger">#FFB4AB</color>
+    <color name="on_danger_container">#FFDAD6</color>
+    <color name="danger_container">#3B0A08</color>
+    <color name="neutral_container">#1E2B29</color>
+
+    <color name="gauge_normal">#4FD8BE</color>
+    <color name="gauge_warm">#FFB74D</color>
+    <color name="gauge_high">#FF8A80</color>
+    <color name="gauge_track">#1F2D2A</color>
+    <color name="gauge_tick">#7F918D</color>
+
+    <color name="lamp_on">#FFC24D</color>
+    <color name="lamp_on_container">#3A2A08</color>
+    <color name="lamp_off">#8B9C98</color>
+    <color name="lamp_off_container">#1B2826</color>
+</resources>
